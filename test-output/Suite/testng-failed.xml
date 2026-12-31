@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.lifesheild.testcase.TC_012_AddCustomers">
+        <methods>
+          <include name="logIn"/>
+          <include name="addCustomer"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.lifesheild.testcase.TC_012_AddCustomers -->
+      <class name="com.lifesheild.testcase.TC_014_Incomplite_doc">
+        <methods>
+          <include name="addcustomer"/>
+          <include name="validateAndShow"/>
+          <include name="setup"/>
+          <include name="logIn"/>
+        </methods>
+      </class> <!-- com.lifesheild.testcase.TC_014_Incomplite_doc -->
+      <class name="com.lifesheild.testcase.TC_016_Block_Duplicate">
+        <methods>
+          <include name="addcustomer"/>
+          <include name="validateAndShow"/>
+          <include name="setup"/>
+          <include name="logIn"/>
+        </methods>
+      </class> <!-- com.lifesheild.testcase.TC_016_Block_Duplicate -->
+      <class name="com.lifesheild.testcase.TC_013_UpadateIncome">
+        <methods>
+          <include name="editAndSerch"/>
+          <include name="logIn"/>
+          <include name="editCustomer"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.lifesheild.testcase.TC_013_UpadateIncome -->
+      <class name="com.lifesheild.testcase.TC_015_invalidMobPan">
+        <methods>
+          <include name="addCustomer"/>
+          <include name="logIn"/>
+          <include name="setup"/>
+          <include name="errorAndValidatePan"/>
+          <include name="errorAndValidateMob"/>
+        </methods>
+      </class> <!-- com.lifesheild.testcase.TC_015_invalidMobPan -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,6 @@
+com\lifesheild\testcase\TC_014_Incomplite_doc.class
+com\lifesheild\base\Basetest.class
+com\lifesheild\testcase\TC_013_UpadateIncome.class
+com\lifesheild\testcase\TC_016_Block_Duplicate.class
+com\lifesheild\testcase\TC_012_AddCustomers.class
+com\lifesheild\testcase\TC_015_invalidMobPan.class

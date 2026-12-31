@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)" verbose="2">
+    <classes>
+      <class name="com.lifesheild.testcase.TC_012_AddCustomers">
+        <methods>
+          <include name="logIn"/>
+          <include name="teardown"/>
+          <include name="addCustomer"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.lifesheild.testcase.TC_012_AddCustomers -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
