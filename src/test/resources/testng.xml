@@ -2,7 +2,12 @@
 <suite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="Suite">
   <test thread-count="5" name="Test">
     <classes>
+      <class name="com.lifesheild.testcase.TC_015_invalidMobPan"/>
+      <class name="com.lifesheild.testcase.TC_013_UpadateIncome"/>
       <class name="com.lifesheild.testcase.TC_012_AddCustomers"/>
+      <class name="com.lifesheild.testcase.demo_test"/>
+      <class name="com.lifesheild.testcase.TC_016_Block_Duplicate"/>
+      <class name="com.lifesheild.testcase.TC_014_Incomplite_doc"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
